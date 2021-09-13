@@ -55,5 +55,4 @@ Here we are going to see how to download and install Webstrom IDE and Github and
 
 
 
-ICP 1 Video - https://drive.google.com/file/d/1VBbsrPJ6AqWGoolVP1MtYDxJ8eYeisUK/view?usp=sharing
 
