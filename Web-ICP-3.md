@@ -29,8 +29,8 @@ CSS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/IC
 
 Task 2 - 
 
-For task 2, replicate similar page to given mockup, 
-Download given file and follow TODO instructions in input file.
+For task 2, replicate the similar page to the given mockup, 
+Download the given file and follow TODO instructions in the input file.
 Implement RWD
 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/documentation/ss1task2.PNG)
@@ -41,4 +41,8 @@ Implement RWD
 Code Link - 
 
 https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/source/Task2/indextask2.html
+
+Video Link - 
+
+https://umsystem.zoom.us/rec/play/Y0zmEaLmQUO0wUGlUBjZG1TejaLaAIIzXh-gmaiWx65mi7MFKEO5dZHSAjmLzH3VAOQR7CdfDQNCQWkq.sSRvZpN4CFDYUX6P?continueMode=true&_x_zm_rtaid=T8fkTovWRr-me7u5J6AHwA.1631512328904.bfae80ae7d6f06b908df62cdd32b6e20&_x_zm_rhtaid=884
 
