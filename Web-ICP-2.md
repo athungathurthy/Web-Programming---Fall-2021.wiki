@@ -54,4 +54,4 @@ Code Link -
 https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Source/Task3/index.html
 
 Video Link - 
-https://umsystem.zoom.us/rec/play/Zy9zZJoIymHPoGELMb7aZ4ktSnW83fXUFqpsBnS663toQx7T3yf6VwikGcr3OOzwGvxTSAPubJMGheYX.EQATzlEVB0syRolc?continueMode=true&_x_zm_rtaid=T8fkTovWRr-me7u5J6AHwA.1631512328904.bfae80ae7d6f06b908df62cdd32b6e20&_x_zm_rhtaid=884
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b1e824c4-5c17-4008-bfc9-ada200771005
