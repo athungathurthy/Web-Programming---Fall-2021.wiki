@@ -44,5 +44,5 @@ https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/sou
 
 Video Link - 
 
-https://umsystem.zoom.us/rec/play/Y0zmEaLmQUO0wUGlUBjZG1TejaLaAIIzXh-gmaiWx65mi7MFKEO5dZHSAjmLzH3VAOQR7CdfDQNCQWkq.sSRvZpN4CFDYUX6P?continueMode=true&_x_zm_rtaid=T8fkTovWRr-me7u5J6AHwA.1631512328904.bfae80ae7d6f06b908df62cdd32b6e20&_x_zm_rhtaid=884
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0888b855-8dac-437d-a95f-ada20065e4d2
 
