@@ -24,7 +24,12 @@ JS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP
 
 Task 2 - 
 
-For Task 2, we have to create a web page that allows the user to search for a GitHub user. It displays - 
+For Task 2, 
+
+Creating a webpage that allows the user to search for a GitHub User which makes the call to the GitHub API (https://api.github.com/)
+
+It displays - 
+
 * Login Name 
 * Login ID
 * Node ID
