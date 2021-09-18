@@ -36,11 +36,11 @@ It displays -
 * Github URL 
 * Github Repositories 
 
-![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search1.PNG)
+![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search_1.PNG)
 
-![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search2.PNG)
+![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search_2.PNG)
 
-![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search3.PNG)
+![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search_3.PNG)
 
 Code Links - 
 
