@@ -28,6 +28,10 @@ Github Repository -
 
 https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy
 
+Video Link -
+
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0eaa6114-ba86-4d6d-baf3-adb0008d6b8f
+
 Code Screenshots - 
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/5.PNG)
@@ -42,11 +46,18 @@ Code Screenshots -
 
 Output - 
 
+Running ng serve on command prompt from the desired location, 
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/1.PNG)
+
+The application will open a browser to http://localhost:4200/ where you can view the page
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/2.PNG)
 
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/4.PNG)
+
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/3.PNG)
 
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy/blob/main/Documentation/4.PNG)
+
+
 
