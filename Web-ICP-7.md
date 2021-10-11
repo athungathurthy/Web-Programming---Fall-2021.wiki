@@ -2,7 +2,7 @@
 
 **Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP7-athungathurthy**
 
-**Video Link:**
+**Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0d211859-c034-4414-82b1-adbe00c1462f**
 
 
 ****
