@@ -1,7 +1,6 @@
 Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP6-athungathurthy
 
-Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22aee61510-dff3-46ef-a2fa-ad9a000ee2ce%22
-
+Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=bf812e13-d236-48fb-8ddc-adb7007fa14e
 
 ***
 
