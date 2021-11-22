@@ -8,7 +8,7 @@ In this ICP, we are learning -
 
 * Node.JS https://nodejs.org/en/
 
-* To run the application, navigate through the source folder in command prompt and run ng serve --open
+* To run the application, navigate through the source folder in command prompt and run **ng serve --open**
 
 * The application will open a browser to http://localhost:4200/ where you can view the page
 
