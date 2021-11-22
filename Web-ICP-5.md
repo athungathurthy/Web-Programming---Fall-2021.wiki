@@ -31,7 +31,7 @@ We are going to combine Task 1 and Task 2 in the same application.
 https://github.com/UMKC-APL-WebMobileProgramming/ICP5-athungathurthy
 
 **Video Link -**
-
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47b38878-1233-4dfb-a897-ade8017a52bc
 
 
 **Code Screenshots -** 
