@@ -53,8 +53,3 @@ Here we are going to see how to download and install Webstrom IDE and Github and
 18. Now we can see the forked repo in our account. 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/screenshots/forkdone.PNG)
 
-
-
-Video Link- 
-
-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=aee0d43d-890e-41c0-afee-ada200721e85
