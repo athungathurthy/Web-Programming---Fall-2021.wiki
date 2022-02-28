@@ -19,10 +19,6 @@ Screenshots -
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Documentation/codess.PNG)
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Documentation/webpage_task1.PNG)
 
-Code Link-
-https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Source/Task1/index.html
-
-***
 
 
 Task 2 - Google Page
@@ -49,9 +45,3 @@ In this Task, We create a cube-shaped color grid using HTML div, span elements, 
 Screenshots - 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Documentation/code.PNG)
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Documentation/webpage.PNG)
-
-Code Link - 
-https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP2/Source/Task3/index.html
-
-Video Link - 
-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b1e824c4-5c17-4008-bfc9-ada200771005
