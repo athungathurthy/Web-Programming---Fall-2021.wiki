@@ -10,16 +10,6 @@ When the user mouse hovers over an image, it should change the empty frame with 
 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/hover.PNG)
 
-Code Links - 
-
-HTML - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/hover/hover.html
-
-CSS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/hover/hover.css
-
-JS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/hover/hover.js
-
-
-
 ***
 
 Task 2 - 
@@ -42,20 +32,6 @@ It displays -
 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Documentation/search_3.PNG)
 
-Code Links - 
-
-HTML - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/Github%20UserFinder/index.html
-
-CSS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/Github%20UserFinder/style.css
-
-JS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/Github%20UserFinder/jquery.js
-
-JS - https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP4/Source/Github%20UserFinder/script.js
-
-
-Video Link - 
-
-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f5775ba8-2604-409a-a1fe-ada701549994
 
 
 
