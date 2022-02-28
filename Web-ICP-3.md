@@ -36,13 +36,3 @@ Implement RWD
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/documentation/ss1task2.PNG)
 
 ![](https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/documentation/ss2task2.PNG)
-
-
-Code Link - 
-
-https://github.com/athungathurthy/Web-Programming---Fall-2021/blob/main/ICP3/source/Task2/indextask2.html
-
-Video Link - 
-
-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0888b855-8dac-437d-a95f-ada20065e4d2
-
